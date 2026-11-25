@@ -5,15 +5,15 @@ cask "clashbar" do
   has_core = File.exist?(File.expand_path("~/Library/Application Support/clashbar/core/mihomo"))
   core_suffix = has_core ? "-no-core" : ""
 
-  version "0.4.8"
+  version "0.4.9"
 
   on_arm do
-    sha256 has_core ? "babbc62fd54cdbe6f6a81f1a36807d7af3251565fbefdc3876d6c360b45a448e" \
-                    : "63c2490e1fa8c8210a7adb7fdee4c20e752ad3185558a9245c3d88816ad2532d"
+    sha256 has_core ? "0991e51c63531b38ec39673123f56b8be8d8a68814192f8d9dd0f38faf28ea8f" \
+                    : "b30a6cccff92ceab8fb9f5ac9925f54a6fd8a48adaf9b6db39d6b0b8ca32bfc1"
   end
   on_intel do
-    sha256 has_core ? "e642707890713524397f9f332282bf4243f40113f31127cb481105131c704720" \
-                    : "4667e8c133797f1d3ed127601271d88686f2472f509d3800071cbc9d7a4d12b7"
+    sha256 has_core ? "67a0d5dfd967670f3a530b669d5b589dd89b9492942d70fefc136340e239eee7" \
+                    : "46a228b03ba05b599bc7fb91fcd85ab5c5c16814538c425983a4eb2877d7b19f"
   end
 
   url "https://github.com/kingcanfish/ClashBar/releases/download/v#{version}/ClashBar-#{version}-#{arch}#{core_suffix}.dmg"
