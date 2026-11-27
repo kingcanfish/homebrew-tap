@@ -6,15 +6,15 @@ cask "mihobar" do
   end
   core_suffix = has_core ? "-no-core" : ""
 
-  version "0.5.0"
+  version "0.5.1"
 
   on_arm do
-    sha256 has_core ? "99b9b46fc44bd46bbf11bd3890d6942f597a532ee49781f841f1908882849a51" \
-                    : "1c0ef16b6255f2c090c2c9218b7cc75f8d200bfd4ad52920bfc1f5269fb1659b"
+    sha256 has_core ? "b5268d89cf413bd351aa091f817f48ba16e88252df394c7ad5b9056f590251ed" \
+                    : "0ef48d858e33dea6a8ff02e3bbb0e45f83e517bd4d84292fcd121d5448b03edf"
   end
   on_intel do
-    sha256 has_core ? "9c4b0eb75a2e5fca2d301ded5d4e661250d30868cbdc83a73f2e36acf2decbf7" \
-                    : "b9ae1640285a5daa5b370226b96ae256a06d49d27913a316408abbe01ad4d191"
+    sha256 has_core ? "de3a6eae2f8e1f7a19c27f0814557540bd1c13414c239a24def0df404ad54b37" \
+                    : "fd631a23db79f6e936cbeaec3da2fa31813edd596984fa0f9c5d72ca28b2e693"
   end
 
   url "https://github.com/kingcanfish/MihoBar/releases/download/v#{version}/MihoBar-#{version}-#{arch}#{core_suffix}.dmg"
