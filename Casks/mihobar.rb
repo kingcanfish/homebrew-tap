@@ -6,20 +6,26 @@ cask "mihobar" do
   end
   core_suffix = has_core ? "-no-core" : ""
 
-  version "0.5.2"
+  version "0.5.3"
 
   on_arm do
-    sha256 has_core ? "8e39358d3f7ab53eeae15580d167b99cdae83a01891b7c39c95ea51482f6b2fb" \
-                    : "37e756e3182e31cbe7e16205a25fd967f1bf2746e71822c232d41fc306b7f6c1"
+    if has_core
+      sha256 "cfe13694ba579a4d1279d504e8dae1180b5f491d586cbe8033a8a2db35ca9257"
+    else
+      sha256 "ac2d0fb929d8677cb769436dfdf3ad4d62f2294a3bf9247b5c13851024a3cbb5"
+    end
   end
   on_intel do
-    sha256 has_core ? "630b746f532afc4383f8d9e9a28ce699b69915ed3158820d5e41586ab73e6d1e" \
-                    : "7c5fc3a190bd6540f67d685bcf7c0f6733e2a478fa8d067e1f13977f247f90c3"
+    if has_core
+      sha256 "636f6bf8126c32f4f0b1413dcc6a855e89d9218406fef7d7a649849880472509"
+    else
+      sha256 "a4f50258a1b9e73817da4a6ff961edec63282b2f6abe0b022696d0a2892245fd"
+    end
   end
 
   url "https://github.com/kingcanfish/MihoBar/releases/download/v#{version}/MihoBar-#{version}-#{arch}#{core_suffix}.dmg"
   name "MihoBar"
-  desc "Lightweight native macOS menu bar network client"
+  desc "Lightweight native menu bar network client"
   homepage "https://github.com/kingcanfish/MihoBar"
 
   livecheck do
