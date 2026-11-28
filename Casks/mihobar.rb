@@ -10,16 +10,16 @@ cask "mihobar" do
 
   on_arm do
     if has_core
-      sha256 "cfe13694ba579a4d1279d504e8dae1180b5f491d586cbe8033a8a2db35ca9257"
-    else
       sha256 "ac2d0fb929d8677cb769436dfdf3ad4d62f2294a3bf9247b5c13851024a3cbb5"
+    else
+      sha256 "cfe13694ba579a4d1279d504e8dae1180b5f491d586cbe8033a8a2db35ca9257"
     end
   end
   on_intel do
     if has_core
-      sha256 "636f6bf8126c32f4f0b1413dcc6a855e89d9218406fef7d7a649849880472509"
-    else
       sha256 "a4f50258a1b9e73817da4a6ff961edec63282b2f6abe0b022696d0a2892245fd"
+    else
+      sha256 "636f6bf8126c32f4f0b1413dcc6a855e89d9218406fef7d7a649849880472509"
     end
   end
 
