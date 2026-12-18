@@ -6,20 +6,20 @@ cask "mihobar" do
   end
   core_suffix = has_core ? "-no-core" : ""
 
-  version "0.5.7"
+  version "0.5.8"
 
   on_arm do
     if has_core
-      sha256 "fa23dc08bb3840edf6f0b48dd9e7d346c933e1af42fb25aeb1e03030209d9b26"
+      sha256 "38c4147a12d868e440fb80c666c33af7286ded38637e7b978ae612a8fb000e2d"
     else
-      sha256 "aa66d67dfd8c4ff8eccedd7af38b7df1084c008aadf43b9b4f9e5c86b88d490e"
+      sha256 "c9efd77d9b8319d383595c7e56d7b02f0da31d877e1ab937b0d07e60fa0eeecc"
     end
   end
   on_intel do
     if has_core
-      sha256 "bd2d49501dadb59d0c76d34541115ba218bf3481c11c95aec181466f2600307e"
+      sha256 "e59219ecc2a44c6cae0800ca83bf891d0a080dcc02604ed1ef8519fa025460a7"
     else
-      sha256 "053288cc271a19f27fc5e2ebb8779eeecb9c5cca49ae609513514624065eda3e"
+      sha256 "7757eb119a0be4a3b244517d0446955eda522cba5e5ac3f54d6d626171dd3e1a"
     end
   end
 
